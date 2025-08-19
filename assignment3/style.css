@@ -1,0 +1,48 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+background-image: url(Grilled-ribeye-steak.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+background-attachment: fixed;
+font-family: "bebas neue", sans-serif;
+}
+
+
+
+.elonsol{
+margin-top: 100px;
+align-items: center;
+text-align: center;
+}
+.elonsol h3{
+text-align: center;
+color: white;
+font-weight: 300;
+padding-top: 10px;
+}
+.elonsol p{
+text-align: center;
+color: white;
+font-weight: 300;
+padding-bottom: 40px;
+margin-top: 10px;
+font-size: 20px;
+}
+.elonsol h1{
+text-align: center;
+padding-top: 10px;
+font-size: 64px;
+color: #f79e05;
+}
+.elonsol a{
+font-family: "poppins", sans-serif;
+background-color: white;
+padding: 15px;
+border: 2px solid #f79e05;
+border-radius: 50px;
+}
